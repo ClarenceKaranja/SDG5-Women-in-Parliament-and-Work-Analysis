@@ -1,0 +1,20 @@
+[
+  {
+    "code": "SG.GEN.PARL.ZS",
+    "file": "data/raw/SG.GEN.PARL.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SG.GEN.PARL.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "7d275dbb6a37e30b9d9fcc02ef018d9da8150667888f6be68e72ce43390e76c5",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "SL.TLF.CACT.FE.ZS",
+    "file": "data/raw/SL.TLF.CACT.FE.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SL.TLF.CACT.FE.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "28c611e7613048fb721a386cb98fbd28ca12efc03f16b4b60e2084b9b1fa07ea",
+    "licence": "CC BY 4.0"
+  }
+]
